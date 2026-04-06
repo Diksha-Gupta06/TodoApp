@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet" />
+    <link rel="icon" href="./assets/icon.webp"/>
+</head>
+<body>
+    <header>
+        <div class="app-name">
+            <i class="fa-regular fa-circle-check" style="color: rgb(255,255,255,0.75);";></i>
+            <h3>To Do List</h3>
+        </div>
+        
+        <div class="theme-switch">
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider round"></span>
+            </label>
+        </div>
+    </header>
+    <nav>
+        <h1>Task List</h1>
+        <i class="fa-regular fa-pen-to-square" style="color: rgb(255,255,255);"></i>
+    </nav>
+    
+
+    <main class="main-section" id="task-container">
+        <div class="task task-list">
+            <div class="left-task-list">
+                <label class="task-toggle">
+                    <input type="checkbox" id="task-checkbox">
+                    <span class="circle"></span>
+                </label>
+                <p>My first task lorem</p>
+            </div>
+            <div class="right-task-list">
+                <label class="star-toggle">
+                    <input type="checkbox">
+                    <span class="star"></span>
+                </label>
+                <button class="delete-task">
+                    <i class="fa-solid fa-circle-minus"></i>
+                </button>
+            </div>
+        </div>
+
+        
+    </main>
+
+    <footer class="task input-bar">
+        <i class="fa-solid fa-plus"></i>
+        <input placeholder="Add a task" class="add-task" id="task-input">
+        <button class="submit-btn" id="add-btn">Confirm</button>
+    </footer>
+        
+    <script src="app.js"></script>
+</body>
+</html>
